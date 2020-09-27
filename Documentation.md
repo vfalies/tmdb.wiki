@@ -1,6 +1,6 @@
 # Documentation
 
-In this page, you will learn how to use feed-io and useful tips to extend it.
+In this page, you will learn how to use tmdb lib and useful tips to extend it.
 
 # Table of contents
 1. [Getting a TMDB instance](#getting-a-tmdb-instance)
